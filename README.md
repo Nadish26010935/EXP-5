@@ -2,7 +2,7 @@
 
 | **Name:** | NADISH R K | **Reg. No.:** | 26010935 |
 |---|---|---|---|
-| **Date:** |22/11/2026 | **Batch / Section:** | 19EE305-26ODJ088|
+| **Date:** |03/12/2026 | **Batch / Section:** | 26ODJ166 |
 
 ---
 
